@@ -101,9 +101,9 @@ h1 .italic{font-style:italic;color:var(--champ)}
 
 /* reveal choreography */
 .reveal-load{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
-h1 .reveal-load{transform:translateY(115%)}
+h1 .reveal-load{transform:translateY(40%)}
 p.reveal-load,div.reveal-load,ul.reveal-load,aside.reveal-load{transform:translateY(26px)}
-@keyframes rise{from{opacity:.25}to{opacity:1;transform:none}}
+@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
 .reveal{transform:translateY(18px);transition:transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 
@@ -257,9 +257,9 @@ p.reveal-load,div.reveal-load,ul.reveal-load,aside.reveal-load{transform:transla
 .cards{margin-top:14px}
 .creator{position:relative;display:grid;grid-template-columns:118px 1fr;gap:8px 34px;
   padding:40px 18px 40px 8px;border-bottom:1px solid var(--line-soft);
-  opacity:0;transform:translateY(28px);animation:cardIn .8s var(--ease) forwards;animation-delay:calc(var(--i)*90ms);
+  transform:translateY(14px);animation:cardIn .8s var(--ease) both;animation-delay:calc(var(--i)*90ms);
   transition:background .45s var(--ease)}
-@keyframes cardIn{to{opacity:1;transform:none}}
+@keyframes cardIn{from{transform:translateY(14px)}to{transform:none}}
 .creator:hover{background:linear-gradient(90deg,rgba(11,61,46,.35),transparent 70%)}
 .creator .rank-numeral{grid-row:1/span 6;font-family:var(--serif);font-style:italic;font-weight:400;
   font-size:clamp(3.6rem,7vw,5.6rem);line-height:.95;color:transparent;
