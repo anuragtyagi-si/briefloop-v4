@@ -100,11 +100,11 @@ h1 .italic{font-style:italic;color:var(--champ)}
 .trust li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold)}
 
 /* reveal choreography */
-.reveal-load{opacity:0;animation:rise .9s var(--ease) forwards;animation-delay:var(--d,0s)}
+.reveal-load{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
 h1 .reveal-load{transform:translateY(115%)}
 p.reveal-load,div.reveal-load,ul.reveal-load,aside.reveal-load{transform:translateY(26px)}
-@keyframes rise{to{opacity:1;transform:none}}
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+@keyframes rise{from{opacity:.25}to{opacity:1;transform:none}}
+.reveal{transform:translateY(18px);transition:transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 
 /* orbital sculpture */
