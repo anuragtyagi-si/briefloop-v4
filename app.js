@@ -364,8 +364,9 @@ if(typeof document!=="undefined"){
     bindSpotlight(document);
     const revealEls=document.querySelectorAll(".reveal");
     if("IntersectionObserver" in window && !reducedMotion()){
-      const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.12});
+      const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:0,rootMargin:"0px 0px -4% 0px"});
       revealEls.forEach(el=>io.observe(el));
+      setTimeout(()=>revealEls.forEach(el=>el.classList.add("in")),4000);
     } else revealEls.forEach(el=>el.classList.add("in"));
     const pre=$("preloader");
     if(pre){ if(reducedMotion()) pre.remove();
